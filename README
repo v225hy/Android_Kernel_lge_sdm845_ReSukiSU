@@ -1,4 +1,7 @@
-        Linux kernel release 4.x <http://kernel.org/>
+本仓库是适用于LGG7THINQ(judyln) for LineageOS21已集成ReSukiSU的内核源码，使用 “bash build.sh”即可开始编译
+ =====================================       
+
+Linux kernel release 4.x <http://kernel.org/>
 
 These are the release notes for Linux version 4.  Read them carefully,
 as they tell you what this is all about, explain how to install the
